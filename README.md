@@ -24,15 +24,15 @@ Hands-on with Python, Scikit-learn, TensorFlow, LangChain, Flask, Docker and Git
 
 Languages<br> <img src="https://skillicons.dev/icons?i=py,js" alt="Python, JavaScript" />
 
-ML & Data<br> <img src="https://skillicons.dev/icons?i=sklearn,tensorflow,numpy,pandas,flask" alt="ML and data stack" />
+ML & Data<br> <img src="https://skillicons.dev/icons?i=sklearn,tensorflow,flask" alt="Scikit-learn, TensorFlow, Flask" /> <img src="https://cdn.simpleicons.org/numpy/4DABCF" alt="NumPy" height="48" /> <img src="https://cdn.simpleicons.org/pandas/E70488" alt="Pandas" height="48" />
 
-Generative AI<br> <img src="https://cdn.simpleicons.org/langchain" alt="LangChain" height="48" />   <img src="https://cdn.simpleicons.org/huggingface" alt="Hugging Face" height="48" />
+AI & Data Engineering<br> <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" /> <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" /> <img src="https://img.shields.io/badge/RAG_Pipelines-6E40C9?style=for-the-badge" alt="RAG Pipelines" /> <img src="https://img.shields.io/badge/Generative_AI-FF6F00?style=for-the-badge" alt="Generative AI" /> <img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge" alt="Model Context Protocol (MCP)" /> <img src="https://img.shields.io/badge/ETL_Pipelines-2E7D32?style=for-the-badge" alt="ETL Pipelines" />
 
 DevOps & Cloud<br> <img src="https://skillicons.dev/icons?i=aws,linux,docker,git,github,gitlab" alt="DevOps and cloud stack" />
 
 Databases<br> <img src="https://skillicons.dev/icons?i=mysql,sqlite" alt="MySQL, SQLite" />   <img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logo=meta&logoColor=white" alt="FAISS" height="40" />   <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" height="40" />
 
-Tools<br> <img src="https://skillicons.dev/icons?i=vscode,postman" alt="Tools" />
+Tools<br> <img src="https://skillicons.dev/icons?i=vscode,postman" alt="VS Code, Postman" /> <img src="https://cdn.simpleicons.org/googlecolab/F9AB00" alt="Google Colab" height="48" />
 
 ---
 
