@@ -23,8 +23,6 @@ Hands-on with Python, Scikit-learn, TensorFlow, LangChain, Flask, Docker and Git
 ## 🛠️ Tech Stack
 
 
-🛠️ Tech Stack
-
 Languages<br> <img src="https://skillicons.dev/icons?i=py,js" alt="Python, JavaScript" />
 
 ML & Data<br> <img src="https://skillicons.dev/icons?i=sklearn,tensorflow" alt="Scikit-learn, TensorFlow" /> <img src="https://cdn.simpleicons.org/numpy/4DABCF" alt="NumPy" height="48" /> <img src="https://cdn.simpleicons.org/pandas/E70488" alt="Pandas" height="48" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib" height="48" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/seaborn/seaborn-original.svg" alt="Seaborn" height="48" />
@@ -36,7 +34,6 @@ DevOps & Cloud<br> <img src="https://skillicons.dev/icons?i=aws,linux,docker,git
 Backend & Databases<br> <img src="https://skillicons.dev/icons?i=flask,mysql,sqlite" alt="Flask, MySQL, SQLite" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlalchemy/sqlalchemy-original.svg" alt="SQLAlchemy" height="48" /> <img src="https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge" alt="REST APIs" height="40" />
 
 Tools<br> <img src="https://skillicons.dev/icons?i=vscode,postman" alt="VS Code, Postman" /> <img src="https://cdn.simpleicons.org/googlecolab/F9AB00" alt="Google Colab" height="48" />
-
 
 
 ---
