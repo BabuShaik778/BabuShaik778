@@ -22,29 +22,17 @@ Hands-on with Python, Scikit-learn, TensorFlow, LangChain, Flask, Docker and Git
 
 ## 🛠️ Tech Stack
 
-**Languages**<br>
-<img src="https://skillicons.dev/icons?i=py" alt="Python" /> &nbsp; Python • SQL
+Languages<br> <img src="https://skillicons.dev/icons?i=py,js" alt="Python, JavaScript" />
 
-**ML & Data**<br>
-<img src="https://skillicons.dev/icons?i=sklearn,tensorflow,numpy,flask" alt="ML stack" /><br>
-Scikit-Learn • TensorFlow • Pandas • NumPy • Matplotlib • Seaborn • Flask
+ML & Data<br> <img src="https://skillicons.dev/icons?i=sklearn,tensorflow,numpy,pandas,flask" alt="ML and data stack" />
 
-**Generative AI**<br>
-RAG • LangChain • FAISS • HuggingFace Embeddings • MCP
+Generative AI<br> <img src="https://cdn.simpleicons.org/langchain" alt="LangChain" height="48" />   <img src="https://cdn.simpleicons.org/huggingface" alt="Hugging Face" height="48" />
 
-**Data Engineering**<br>
-ETL Pipelines • Data Ingestion • Transformation • Integration • Cleaning • Validation
+DevOps & Cloud<br> <img src="https://skillicons.dev/icons?i=aws,linux,docker,git,github,gitlab" alt="DevOps and cloud stack" />
 
-**DevOps & Cloud**<br>
-<img src="https://skillicons.dev/icons?i=aws,linux,docker,github,gitlab" alt="DevOps stack" /><br>
-AWS • Linux • Docker • Git • GitHub • GitLab
+Databases<br> <img src="https://skillicons.dev/icons?i=mysql,sqlite" alt="MySQL, SQLite" />   <img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logo=meta&logoColor=white" alt="FAISS" height="40" />   <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" height="40" />
 
-**Tools**<br>
-<img src="https://skillicons.dev/icons?i=vscode,postman,sqlite" alt="VS Code, Postman, SQLite" /><br>
-VS Code • Postman • Jupyter Notebook • Google Colab • SQLite • Excel
-
-**AI Tools**<br>
-Claude • ChatGPT • GitHub Copilot • Cursor • Gemini • Hugging Face
+Tools<br> <img src="https://skillicons.dev/icons?i=vscode,postman" alt="Tools" />
 
 ---
 
