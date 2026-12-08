@@ -35,6 +35,7 @@ Backend & Databases<br> <img src="https://skillicons.dev/icons?i=flask,mysql,sql
 
 Tools<br> <img src="https://skillicons.dev/icons?i=vscode,postman" alt="VS Code, Postman" /> <img src="https://cdn.simpleicons.org/googlecolab/F9AB00" alt="Google Colab" height="48" />
 <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
+<img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor" />
 
 
 ---
