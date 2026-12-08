@@ -34,6 +34,7 @@ DevOps & Cloud<br> <img src="https://skillicons.dev/icons?i=aws,linux,docker,git
 Backend & Databases<br> <img src="https://skillicons.dev/icons?i=flask,mysql,sqlite" alt="Flask, MySQL, SQLite" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlalchemy/sqlalchemy-original.svg" alt="SQLAlchemy" height="48" /> <img src="https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge" alt="REST APIs" height="40" />
 
 Tools<br> <img src="https://skillicons.dev/icons?i=vscode,postman" alt="VS Code, Postman" /> <img src="https://cdn.simpleicons.org/googlecolab/F9AB00" alt="Google Colab" height="48" />
+<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
 
 
 ---
