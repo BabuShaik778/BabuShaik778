@@ -9,7 +9,6 @@
   <a href="https://github.com/BabuShaik778/ChatQuery-AI-Multi-Source-Retrieval-Chatbot-System-"><img src="https://img.shields.io/github/stars/BabuShaik778/ChatQuery-AI-Multi-Source-Retrieval-Chatbot-System-?style=flat&label=GitHub%20Stars&color=yellow" alt="GitHub Stars" /></a>
   <a href="https://github.com/BabuShaik778?tab=followers"><img src="https://img.shields.io/github/followers/BabuShaik778?style=flat&label=Followers&color=green" alt="Followers" /></a>
 </p>
----
 
 ## Overview
 
