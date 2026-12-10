@@ -63,6 +63,7 @@ Tools<br> <img src="https://skillicons.dev/icons?i=vscode,postman" alt="VS Code,
 - Built an ETL pipeline to extract, transform, and integrate marketing data using Python and SQL.
 - Implemented data cleaning, validation, and transformation to ensure consistent and reliable datasets
 - Processed 176 records with zero rejected records and stored structured data in SQLite for analytics and reporting.
+  
 
 ---
 
