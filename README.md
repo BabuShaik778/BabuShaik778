@@ -1,8 +1,9 @@
-# Babu Shaik
+<h1 align="center">Babu Shaik</h1>
+ 
+<h3 align="center">AI/ML Engineer | Generative AI, RAG & MLOps</h3>
+ 
+<p align="center">Computer Science Graduate | Audisankara College of Engineering and Technology</p>
 
-### AI/ML Engineer | Generative AI, RAG & MLOps
-
-Computer Science Graduate | Audisankara College of Engineering and Technology
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=BabuShaik778&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
